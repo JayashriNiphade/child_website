@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses - Baby Kids</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background-color: #fffaf5;
+    }
+
+    /* Header */
+    .kz-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 50px;
+      background-color: #fff;
+      border-bottom: 1px solid #eee;
+    }
+
+    .kz-logo img {
+      height: 50px;
+    }
+
+    .kz-nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    .kz-nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      font-size: 16px;
+    }
+
+    .kz-header-right {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .kz-course-btn {
+      background-color: #f47b7b;
+      color: white;
+      border: none;
+      padding: 10px 30px;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .kz-call-box {
+      font-size: 14px;
+      color: #555;
+      text-align: right;
+    }
+
+    .kz-call-box strong {
+      display: block;
+      font-size: 16px;
+      color: #333;
+    }
+
+    /* Hero Section */
+    .kz-hero {
+      background-image: url('images/post-02.jpeg'); /* Replace with correct image path */
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      position: relative;
+    }
+
+    .kz-hero-overlay {
+      width: 100%;
+      height: 100%;
+      background-color: rgba(255, 255, 255, 0.7);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .kz-hero-title {
+      font-size: 80px;
+      font-weight: bold;
+      color: #444;
+      letter-spacing: 5px;
+    }
+
+    .kz-hero-subtitle {
+      font-size: 14px;
+      color: #333;
+      text-transform: uppercase;
+      margin-top: 10px;
+      letter-spacing: 2px;
+    }
+
+    .kz-search-box {
+      margin-top: 40px;
+      display: flex;
+      max-width: 600px;
+      width: 100%;
+    }
+
+    .kz-search-box input {
+      flex: 1;
+      padding: 15px;
+      border: none;
+      border-radius: 5px 0 0 5px;
+      font-size: 16px;
+    }
+
+    .kz-search-box button {
+      background-color: #62c29e;
+      color: white;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 0 5px 5px 0;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .kz-giraffe-img {
+      position: absolute;
+      bottom: 5px;
+      left: 10px;
+      width: 100px;
+    }
+
+    /* Courses Section */
+    .kz-courses-section {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      padding: 60px 40px;
+      flex-wrap: wrap;
+      background: white;
+    }
+
+    .kz-course-card {
+      background: white;
+      width: 420px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .kz-course-image img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .kz-course-content {
+      padding: 20px 30px 30px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .kz-course-header h3 {
+      font-weight: 500;
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .kz-course-tags {
+      font-size: 14px;
+      color: #666;
+      display: flex;
+      gap: 15px;
+      font-weight: 400;
+      margin-bottom: 15px;
+    }
+
+    .kz-course-description {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    .kz-course-author {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .kz-course-footer {
+      background: #fdf6ec;
+      padding: 20px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-radius: 0 0 10px 10px;
+    }
+
+    .kz-price {
+      font-size: 20px;
+      font-weight: 700;
+      color: #333;
+    }
+
+    .kz-enroll-btn {
+      background: #e3774d;
+      color: white;
+      border: none;
+      padding: 10px 30px;
+      border-radius: 25px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+    }
+
+    .kz-enroll-btn:hover {
+      background: #c96a38;
+    }
+    .section2-contact-wrapper {
+  background-color: #fdfaf5;
+  padding: 60px 30px 100px;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+.section2-contact-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.section2-contact-card {
+  width: 300px;
+  margin: 30px 15px;
+  padding: 10px;
+}
+
+.section2-icon-img {
+  width: 80px;
+  height: auto;
+  margin-bottom: 25px;
+}
+
+.section2-title {
+  font-size: 30px;
+  color: #222;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+.section2-description {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+.section2-email {
+  display: block;
+  font-size: 17px;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 5px;
+  text-decoration: underline;
+  line-height: 1.6;
+}
+
+.section2-phone {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+
+    @media (max-width: 768px) {
+      .kz-header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+        gap: 20px;
+      }
+
+      .kz-nav ul {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .kz-header-right {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      .kz-hero-title {
+        font-size: 50px;
+      }
+
+      .kz-search-box {
+        flex-direction: column;
+      }
+
+      .kz-search-box input,
+      .kz-search-box button {
+        width: 100%;
+        border-radius: 5px;
+        margin: 5px 0;
+      }
+
+      .kz-courses-section {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+    .section2-contact-wrapper {
+  background-color: #fdfaf5;
+  padding: 60px 30px 100px;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  position: relative; 
+}
+
+.section2-grass-img {
+  position: absolute;
+  bottom: 0;
+  margin-bottom: 90px;
+  right: 30px;
+  width: 80px;
+  height: 180px;
+  z-index: 1;
+}
+
+
+.contact-section {
+  max-width: 1200px;
+  margin: auto;
+  position: relative;
+  padding: 60px 20px;
+}
+
+.contact-header {
+  text-align: center;
+  padding-bottom: 30px;
+}
+
+.contact-header .subtitle {
+  color: #eb6c3c;
+  font-weight: bold;
+  letter-spacing: 1px;
+  font-size: 14px;
+}
+
+.contact-header h1 {
+  font-size: 60px;
+  font-family: 'Gloria Hallelujah', cursive;
+  margin: 10px 0;
+}
+
+.contact-header .highlight {
+  color: #eb6c3c;
+}
+
+.contact-header .description {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 16px;
+  color: #666;
+}
+
+.step-indicator {
+  display: flex;
+  justify-content: space-around;
+  margin: 40px 0 20px;
+}
+
+.step {
+  text-align: center;
+}
+
+.step span {
+  display: inline-block;
+  background-color: #eb6c3c;
+  color: white;
+  font-weight: bold;
+  padding: 10px 16px;
+  border-radius: 50%;
+  margin-bottom: 5px;
+}
+
+.step p {
+  font-size: 14px;
+  color: #333;
+}
+
+.contact-form {
+  background-color: #fafafa;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.05);
+  position: relative;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full {
+  grid-column: 1 / -1;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+input,
+select,
+textarea {
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 28px;
+  font-size: 16px;
+  outline: none;
+}
+
+textarea {
+  border-radius: 20px;
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-submit {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.form-submit button {
+  background-color: #eb6c3c;
+  width:800px;
+  color: white;
+  padding: 19px 0px;
+  border: none;
+  font-size: 16px;
+  border-radius: 40px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.form-submit button:hover {
+  background-color: #d85c29;
+}
+
+
+.flower {
+  position: absolute;
+  bottom: 600px;
+  left: -150px;
+  width: 120px;
+  height: auto;
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+.sone-area {
+  background-color: #fefbf5;
+  padding: 60px 20px;
+}
+
+.sone-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sone-card {
+ 
+  border-radius: 15px;
+  text-align: center;
+  padding: 30px 20px;
+  flex: 1 1 300px;
+  position: relative;
+}
+
+.sone-image {
+  max-width: 100%;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  height: auto;
+}
+
+.sone-image-full {
+  width: 100%;
+  height: 350px;
+  border-radius: 0;
+  margin-bottom: 20px;
+  object-fit: cover;
+
+}
+
+.sone-card-center {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+
+.sone-title {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.sone-text {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+
+.sone-button {
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 14px;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+  color: #fff;
+}
+
+.sone-btn-green {
+  background-color: #6fcf97;
+}
+
+.sone-btn-green:hover {
+  background-color: #58b77b;
+}
+
+.sone-btn-pink {
+  background-color: #f26666;
+}
+
+.sone-btn-pink:hover {
+  background-color: #d14f4f;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .sone-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .sone-card {
+    width: 100%;
+  }
+}
+
+ .hero9-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  padding: 2rem;
+  background-color:#fefaf3;
+}
+.hero9-left h1 {
+  font-size: 60px;
+  color: #e05b33;
+}
+.hero9-left p {
+  margin-top: 0.5rem;
+  color: #666;
+}
+.subscribe-form {
+  background-color: #fefaf3;  
+  padding: 10px 20px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;                  
+  max-width: 400px;           
+}
+
+.subscribe-form input {
+  padding: 0.7rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+}
+.subscribe-form button {
+  margin-left: 0.5rem;
+  padding: 0.7rem 1.5rem;
+  background: #5ecbeb;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+.hero9-decor {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 60px;   
+  height: auto;    
+  z-index: 100;       
+}
+.hero9-decor img{
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+.footer-info-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  margin-left: 50px;
+  gap: 2rem;
+  padding: 2rem 0;
+  background-color:#fefaf3;
+}
+.column h2 {
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  line-height: 3%;
+  color: #222;
+  margin-bottom: 1rem;
+}
+.column p {
+  color: #444;
+  line-height: 2.2px;
+  font-size: 0.95rem;
+  line-height: 2.5;
+}
+
+ul li{
+  line-height: 25px;
+}
+
+.phone-block {
+  display: flex;
+  align-items: center;
+  margin-top: 1rem;
+}
+.phone-icon {
+  background-color: #57c28b;
+  color: #fff;
+  padding: 10px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  margin-right: 10px;
+}
+.phone-text small {
+  color: #666;
+}
+.phone-text strong {
+  color: #222;
+  font-size: 1rem;
+}
+
+.column ul {
+  list-style: none;
+  padding: 0;
+}
+.info ul li::before {
+  content: "➤ ";
+  color: #f4b400;
+}
+.contacts ul li::before {
+  content: "✔ ";
+  color: #34a853;
+}
+.column ul li {
+  margin-bottom: 8px;
+}
+.column a {
+  text-decoration: none;
+  color: #444;
+}
+
+.news-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.news-item img {
+  width: 120px;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  display:block;
+  /* object-fit: cover; */
+  /* margin-right: 12px; */
+}
+.news-text strong {
+  display: block;
+  margin-right: 30%;
+  color: #222;
+  margin-bottom: 4px;
+}
+.news-text p {
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.bottom-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 0;
+  border-top: 1px solid #ddd;
+}
+.footer-left img {
+  height: 40px;
+}
+.footer-center {
+  text-align: center;
+}
+.footer-center a {
+  color: #555;
+  text-decoration: none;
+  margin: 0 8px;
+}
+.footer-center span {
+  color: #999;
+}
+.footer-right .btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 20px;
+  margin-left: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.footer-right .demos {
+  background: #f4d03f;
+}
+.footer-right .purchase {
+  background: #f3756d;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-info-section {
+    grid-template-columns: 1fr 1fr; /* 2 columns on tablet */
+  }
+  .bottom-bar {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+@media (max-width: 480px) {
+  .footer-info-section {
+    grid-template-columns: 1fr; /* stack columns on mobile */
+  }
+}
+
+
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="kz-header">
+    <div class="kz-logo">
+      <img src="c:\Users\ADMIN\OneDrive\Project_img\baby_kidslogo.png" alt="Logo">
+    </div>
+    <nav class="kz-nav">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Pages</a></li>
+        <li><a href="#">Courses</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="kz-header-right">
+      <button class="kz-course-btn">📩 Contact</button>
+      <div class="kz-call-box">
+        Call Us<br>
+        <strong>+1 233 587 36</strong>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="kz-hero">
+    <div class="kz-hero-overlay">
+      <h1 class="kz-hero-title">Contact</h1>
+      <p class="kz-hero-subtitle">KINDERGARTEN WORDPRESS THEME</p>
+      <div class="kz-search-box">
+        <input type="text" placeholder="Type to start searching...">
+        <button>SEARCH</button>
+      </div>
+    </div>
+    <img src="c:\Users\ADMIN\OneDrive\Project_img\Animal-11.png" class="kz-giraffe-img" alt="bean">
+  </section>
+
+<!-- New Page -->
+
+<section class="section2-contact-wrapper">
+  <div class="section2-contact-container">
+
+    <div class="section2-contact-card">
+      <img src="c:\Users\ADMIN\OneDrive\Project_img\ico-01-150x150.png" alt="Bee Icon" class="section2-icon-img">
+      <h3 class="section2-title">General Inquiries</h3>
+      <p class="section2-description">
+        Have questions? Our team is here to help with any information you need.
+      </p>
+      <a href="mailto:info@babykids.com" class="section2-email">info@babykids.com</a>
+      <p class="section2-phone">+1 583 454 846</p>
+    </div>
+
+    <div class="section2-contact-card">
+      <img src="c:\Users\ADMIN\OneDrive\Project_img\ico-02.png" alt="Plane Icon" class="section2-icon-img">
+      <h3 class="section2-title">Support Requests</h3>
+      <p class="section2-description">
+        Need assistance or technical support?<br>
+        Reach out to our dedicated helpdesk.
+      </p>
+      <a href="mailto:edu@babykids.com" class="section2-email">edu@babykids.com</a>
+      <p class="section2-phone">+1 693 584 468</p>
+    </div>
+
+    <div class="section2-contact-card">
+      <img src="c:\Users\ADMIN\OneDrive\Project_img\ico-03.png" alt="Horse Icon" class="section2-icon-img">
+      <h3 class="section2-title">Partnership</h3>
+      <p class="section2-description">
+        Interested in collaborating? Let’s build something meaningful together.
+      </p>
+      <a href="mailto:book@babykids.com" class="section2-email">book@babykids.com</a>
+      <p class="section2-phone">+1 648 457 468</p>
+    </div>
+     <img src="c:\Users\ADMIN\OneDrive\Project_img\Untitled-6-copy-139x300.png" alt="Grass" class="section2-grass-img">
+
+
+  </div>
+</section>
+
+<section class="contact-section">
+  <div class="contact-header">
+    <p class="subtitle">GET IN TOUCH WITH US</p>
+    <h1>We’d <span class="highlight">Love</span> to Hear from You!</h1>
+    <p class="description">
+      Have questions or want to join our fun days? Our kind teachers are here to help you and your family feel happy and comfortable every step of the way.
+    </p>
+  </div>
+
+  <form class="contact-form">
+    <div class="step-indicator">
+      <div class="step active"><span>1</span><p>Personal Informations</p></div>
+      <div class="step"><span>2</span><p>Choose Donation</p></div>
+      <div class="step"><span>3</span><p>Contact Informations</p></div>
+    </div>
+
+    <div class="form-grid">
+      <div class="form-group">
+        <label>Name *</label>
+        <input type="text" placeholder="Insert your name" required />
+      </div>
+
+      <div class="form-group">
+        <label>Surname *</label>
+        <input type="text" placeholder="Insert your surname" required />
+      </div>
+
+      <div class="form-group">
+        <label>Email *</label>
+        <input type="email" placeholder="Insert your email" required />
+      </div>
+
+      <div class="form-group">
+        <label>Your country *</label>
+        <select required>
+          <option value="">Not Set</option>
+          <option value="us">USA</option>
+          <option value="uk">UK</option>
+          <option value="in">India</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>City *</label>
+        <input type="text" placeholder="Your City" required />
+      </div>
+
+      <div class="form-group">
+        <label>Address *</label>
+        <input type="text" placeholder="Insert your address" required />
+      </div>
+
+      <div class="form-group">
+        <label>Zip Code *</label>
+        <input type="text" placeholder="Type your Zip Code" required />
+      </div>
+
+      <div class="form-group full">
+        <label>Message</label>
+        <textarea placeholder="Write your message"></textarea>
+      </div>
+    </div>
+
+    <div class="form-submit">
+      <button type="submit">NEXT</button>
+    </div>
+  </form>
+
+  <!-- Decorative images (optional) -->
+  <div class="flower">
+    <img src="c:\Users\ADMIN\OneDrive\Project_img\Untitled-8-copy-163x300.png" alt="flower">
+  </div>
+</section>
+
+<section class="sone-area">
+  <div class="sone-container">
+
+    <!-- First card: Circular image with text below -->
+    <div class="sone-card">
+      <img src="c:\Users\ADMIN\OneDrive\Project_img\pr-31.jpeg" alt="Peaceful Learning Time" class="sone-image" />
+      <h2 class="sone-title">Peaceful Learning Time</h2>
+      <p class="sone-text">
+        Enjoy our Special Calm Time, created to help children feel safe, focused, and ready to learn. 
+        Through gentle activities and quiet moments, we support their emotional growth and happiness.
+      </p>
+      <a href="mailto:info@yourwebsite.com" class="sone-button sone-btn-green">Contact Us</a>
+    </div>
+
+    <!-- Middle card: Full width image with title only below -->
+    <div class="sone-card sone-card-center">
+      <img src="c:\Users\ADMIN\OneDrive\Project_img\sq-05.jpeg" alt="Learning Adventures" class="sone-image-full" />
+      <h2 class="sone-title">Learning Adventures</h2>
+    </div>
+
+    <!-- Third card: Circular image with text below -->
+    <div class="sone-card">
+      <img src="c:\Users\ADMIN\OneDrive\Project_img\sq-03-1.jpg" alt="Path to Growth" class="sone-image" />
+      <h2 class="sone-title">Path to Growth</h2>
+      <p class="sone-text">
+        We believe learning is a journey full of discovery and care. Whether children need a quiet break, 
+        new challenges, or joyful play, we're here to guide and encourage every step of their learning path.
+      </p>
+      <a href="mailto:info@yourwebsite.com" class="sone-button sone-btn-pink">Ask Us</a>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="hero9-section">
+  <div class="hero9-left">
+    <h1>Learning in Action</h1>
+    <p>Together, we can nurture growth and build confidence</p>
+  </div>
+  <div class="hero9-right">
+    <form class="subscribe-form">
+      <input type="email" placeholder="Email" />
+      <button type="submit">SEND</button>
+    </form>
+  </div>
+  <div class="hero9-decor"> 
+    <img src="c:\Users\ADMIN\OneDrive\Project_img\Untitled-11-copy (1).png" alt="decorative" />
+  </div>
+</section>
+
+<section class="footer-info-section">
+  <div class="column school">
+    <h2>School :</h2>
+    <p>We provide immediate and long-term support to foster your child’s development and well‑being, offering personalized learning, care routines.</p>
+    <div class="phone-block">
+      <div class="phone-icon">📞</div>
+      <div class="phone-text">
+        <small>Call Us</small><br>
+        <strong>+1 233 587 36</strong>
+      </div>
+    </div>
+  </div>
+
+  <div class="column info">
+    <h2>Info :</h2>
+    <ul>
+      <li>Learning Activities</li>
+      <li>Motor Skills Development</li>
+      <li>Creative Expression</li>
+      <li>Social & Group Play</li>
+      <li>Family Support Programs</li>
+    </ul>
+  </div>
+
+  <div class="column contacts">
+    <h2>Contacts :</h2>
+    <ul>
+      <li>General Inquiries</li>
+      <li><a href="mailto:info@babykids.org">info@babykids.org</a></li>
+      <li>Enrollment & Visits</li>
+      <li><a href="mailto:edu@babykids.com">edu@babykids.com</a></li>
+      <li>Educational Coordinator</li>
+    </ul>
+  </div>
+
+  <div class="column news">
+    <h2>Recent News :</h2>
+    <div class="news-item">
+      <img src="c:\Users\ADMIN\OneDrive\Project_img\post-06.jpg" alt="Shine Bright">
+      <div class="news-text">
+        <strong>Shine Bright</strong>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing</p>
+      </div>
+    </div>
+    <div class="news-item">
+      <img src="c:\Users\ADMIN\OneDrive\Project_img\post-05.jpg" alt="Little Smiles">
+      <div class="news-text">
+        <strong>Little Smiles</strong>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bottom-bar">
+  <div class="footer-left">
+    <img src="c:\Users\ADMIN\OneDrive\Project_img\babykidslogo.png" alt="Baby Kids Logo">
+  </div>
+  <div class="footer-center">
+    <a href="#">Partnerships</a>
+    <span>·</span>
+    <a href="#">Customer Support</a>
+    <span>·</span>
+    <a href="#">Privacy Policy</a>
+  </div>
+  <div class="footer-right">
+    <button class="btn demos">DEMOS</button>
+    <button class="btn purchase">PURCHASE</button>
+  </div>
+</footer>
+
+
+
+
+</body>
+
+</html>

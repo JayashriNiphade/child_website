@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baby Kids — Simple Hero</title>
+  <!-- Google Fonts (will load when online) -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Shadows+Into+Light&display=swap" rel="stylesheet">
+  <style>
+    /* Reset & base */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{font-family:Montserrat,system-ui,Arial,sans-serif;background:#fbf7f1;color:#222}
+
+    /* Header */
+    .topbar{display:flex;align-items:center;justify-content:space-between;padding:18px 40px;border-bottom:1px solid rgba(0,0,0,0.03);}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:140px;height:42px;display:flex;align-items:center;gap:10px}
+    .logo img{height:100%}
+    nav ul{display:flex;gap:26px;list-style:none;font-size:15px}
+    nav a{text-decoration:none;color:#333;letter-spacing:1px}
+
+    /* Hero */
+    .hero{display:flex;align-items:stretch;min-height:68vh}
+    .hero-left{flex:1;background:#fbf7f1;padding:80px 60px;position:relative;overflow:hidden}
+    .hero-right{flex:1;background:#fff;display:flex;align-items:center;justify-content:center;}
+
+    /* Big title style to imitate chalk/crayon */
+    .hero-title{font-family:'Shadows Into Light', cursive;font-size:150px;line-height:0.9;color:#222;transform:translateY(10px)}
+    @media (max-width:1100px){.hero-title{font-size:110px}}
+    @media (max-width:800px){.hero{flex-direction:column}.hero-title{font-size:72px;text-align:center;padding-top:30px}}
+
+    /* Bee illustration (simple circle) */
+    .bee{position:absolute;right:30%;top:20%;width:92px;height:72px;background:orange;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 0 rgba(0,0,0,0.06)}
+    .bee::after{content:'';position:absolute;width:38px;height:50px;background:transparent;border-left:2px solid rgba(0,0,0,0.08);transform:rotate(20deg);left:-12px}
+
+    /* Decorative tiny icons */
+    .pattern{position:absolute;left:10px;top:40px;opacity:0.06;font-size:22px}
+
+    /* Right image */
+    .hero-image{width:100%;max-width:720px;height:100%;object-fit:cover}
+    .image-wrap{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+
+    /* Small utilities */
+    .controls{display:flex;gap:12px;align-items:center}
+    .cta{background:#f7c948;padding:10px 14px;border-radius:24px}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">
+        <!-- Replace this with your real logo image -->
+        <img src="https://via.placeholder.com/140x42?text=Baby+Kids" alt="logo">
+      </div>
+      <div style="font-size:14px;color:#666">Conditions &nbsp; • &nbsp; Quality</div>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Pages</a></li>
+        <li><a href="#">Courses</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="controls">
+      <div class="cta">Cart</div>
+      <div style="width:36px;height:36px;border-radius:50%;background:#f7c948"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-left">
+        <div class="pattern">✏️ ✂️ ⭐️</div>
+        <div class="bee" aria-hidden="true">🐝</div>
+        <h1 class="hero-title">Education</h1>
+      </div>
+
+      <div class="hero-right">
+        <div class="image-wrap">
+          <!-- Replace this placeholder with your child photo or local image -->
+          <img class="hero-image" src="https://via.placeholder.com/900x900?text=Child+Photo" alt="child">
+        </div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>

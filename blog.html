@@ -1,0 +1,987 @@
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses - Baby Kids</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+    }
+
+
+    .header98 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 50px;
+      background-color: #fff;
+    }
+
+    .logo32 {
+      font-size: 30px;
+      font-weight: bold;
+      color: #f15b5b;
+      display: flex;
+      align-items: center;
+    }
+
+    .logo32 img {
+      height: 28px;
+      margin: 0 8px;
+    }
+
+    .nav45 ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav45 ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      font-size: 16px;
+    }
+
+    .nav45 ul li a.active {
+      color: #f15b5b;
+    }
+
+    .topRight67 {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .courseBtn21 {
+      background-color: #f47b7b;
+      color: white;
+      border: none;
+      padding: 10px 30px;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .callBox11 {
+      font-size: 14px;
+      color: #555;
+      text-align: right;
+    }
+
+    .callBox11 strong {
+      display: block;
+      font-size: 16px;
+      color: #333;
+    }
+
+
+    .hero90 {
+      background-image: url('c:\Users\ADMIN\OneDrive\Project_img\post-02.jpeg');
+      /* Replace with your actual image path */
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      position: relative;
+    }
+
+    .heroOverlay29 {
+      width: 100%;
+      height: 100%;
+      background-color: rgba(255, 255, 255, 0.7);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .heroTitle66 {
+      font-size: 80px;
+      font-weight: bold;
+      color: #444;
+      letter-spacing: 5px;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+    }
+
+    .heroSubtitle88 {
+      font-size: 14px;
+      color: #333;
+      text-transform: uppercase;
+      margin-top: 10px;
+      letter-spacing: 2px;
+    }
+
+    .searchBox23 {
+      margin-top: 40px;
+      display: flex;
+      max-width: 600px;
+      width: 100%;
+    }
+
+    .searchBox23 input {
+      flex: 1;
+      padding: 15px;
+      border: none;
+      border-radius: 5px 0 0 5px;
+      font-size: 16px;
+    }
+
+    .searchBox23 button {
+      background-color: #62c29e;
+      color: white;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 0 5px 5px 0;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+
+    .giraffeImg79 {
+      position: absolute;
+      bottom: 5px;
+      left: 10px;
+      width: 100px;
+    }
+
+
+
+    @media (max-width: 768px) {
+      .header98 {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+        gap: 20px;
+      }
+
+      .nav45 ul {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .topRight67 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      .heroTitle66 {
+        font-size: 50px;
+      }
+
+      .searchBox23 {
+        flex-direction: column;
+      }
+
+      .searchBox23 input,
+      .searchBox23 button {
+        width: 100%;
+        border-radius: 5px;
+        margin: 5px 0;
+      }
+
+      .giraffeImg79,
+      .flowerImg57 {
+        display: none;
+      }
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fdfcf8;
+      margin: 0;
+      padding: 0;
+    }
+
+    .courses-section {
+      margin-top: -50px;
+      display: flex;
+      justify-content: center;
+      gap: 70px;
+      padding: 50px 40px;
+      flex-wrap: wrap;
+    }
+
+    .course-card {
+      background: white;
+      width: 400px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .course-image img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+
+    .course-content {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    .course-header h3 {
+      margin: 0 0 10px;
+      font-size: 22px;
+    }
+
+    .course-tags {
+      display: flex;
+      gap: 10px;
+      font-size: 14px;
+      color: #666;
+    }
+
+    .tag {
+      background-color: #f3f3f3;
+      padding: 3px 8px;
+      border-radius: 5px;
+    }
+
+    .course-description {
+      font-size: 14px;
+      color: #444;
+      margin: 15px 0;
+    }
+
+    .course-author {
+      font-size: 13px;
+      color: #999;
+      margin-bottom: 15px;
+    }
+
+    .course-footer {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      color: #aaa;
+      font-size: 14px;
+    }
+
+    .new-price {
+      color: #000;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    /* Buttons */
+    .btn {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 20px;
+      font-size: 14px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    .enroll {
+      background-color: #ff7b54;
+      color: white;
+    }
+
+    .enroll:hover {
+      background-color: #e56742;
+    }
+
+    .demo {
+      background-color: #facc15;
+      color: #333;
+    }
+
+    .demo:hover {
+      background-color: #fbbf24;
+    }
+
+    .purchase {
+      background-color: #ef4444;
+      color: white;
+    }
+
+    .purchase:hover {
+      background-color: #dc2626;
+    }
+
+    .courses-section {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      padding: 60px 40px;
+      flex-wrap: wrap;
+      background: white;
+    }
+
+    .course-card {
+      background: white;
+      width: 420px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .course-image img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .course-content {
+      padding: 20px 30px 30px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .course-header {
+      margin-bottom: 15px;
+    }
+
+    .course-header h3 {
+      font-weight: 500;
+      font-size: 24px;
+      margin-bottom: 5px;
+      color: #333;
+    }
+
+    .course-tags {
+      font-size: 14px;
+      color: #666;
+      display: flex;
+      gap: 10px;
+      font-weight: 300;
+    }
+
+    .course-tags .tag {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 400;
+    }
+
+    .course-description {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #555;
+      margin-bottom: 25px;
+      flex-grow: 1;
+    }
+
+    .course-author {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .course-footer {
+      background: #fdf6ec;
+      padding: 20px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-radius: 0 0 10px 10px;
+    }
+
+    .new-price {
+      font-size: 20px;
+      font-weight: 700;
+      color: #333;
+    }
+
+    .btn.enroll {
+      background: #e3774d;
+      color: white;
+      border: none;
+      padding: 10px 30px;
+      border-radius: 25px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+    }
+
+    .btn.enroll:hover {
+      background: #c96a38;
+    }
+
+    .hero9-section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      padding: 2rem;
+      background-color: #fefaf3;
+    }
+
+    .hero9-left h1 {
+      font-size: 60px;
+      color: #e05b33;
+    }
+
+    .hero9-left p {
+      margin-top: 0.5rem;
+      color: #666;
+    }
+
+    .subscribe-form {
+      background-color: #fefaf3;
+      padding: 10px 20px;
+      border-radius: 30px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      max-width: 400px;
+    }
+
+    .subscribe-form input {
+      padding: 0.7rem 1rem;
+      border: 1px solid #ccc;
+      border-radius: 25px;
+    }
+
+    .subscribe-form button {
+      margin-left: 0.5rem;
+      padding: 0.7rem 1.5rem;
+      background: #5ecbeb;
+      color: #fff;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+    }
+
+    .hero9-decor {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 60px;
+      height: auto;
+      z-index: 100;
+    }
+
+    .hero9-decor img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+
+.card8-section {
+  display: flex;
+  margin-top: 60px;
+  padding-left: 40px;
+  padding-right: 40px;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card8{
+  position: relative;
+  width: 30%;
+  min-width: 280px;
+  height: 400px;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card8:hover {
+  transform: scale(1.02);
+}
+
+.card8 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card8-content {
+  position: absolute;
+  bottom: 0;
+  color: white;
+  padding: 20px;
+  width: 100%;
+  z-index: 2;
+}
+
+.card8::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0.2));
+  z-index: 1;
+}
+
+.date {
+  background-color: #f77f5d;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  display: inline-block;
+  margin-bottom: 10px;
+  position: relative;
+  z-index: 2;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  position: relative;
+  z-index: 2;
+}
+
+.description {
+  font-size: 16px;
+  position: relative;
+  z-index: 2;
+}
+body {
+   background-color: #fefaf3; 
+}
+
+.hero9-section {
+    margin-top: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  padding: 2rem;
+  background-color:#fefaf3;
+}
+.hero9-left h1 {
+  font-size: 60px;
+  color: #e05b33;
+}
+.hero9-left p {
+  margin-top: 0.5rem;
+  color: #666;
+}
+.subscribe-form {
+  background-color: #fefaf3;  
+  padding: 10px 20px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;                  
+  max-width: 400px;           
+}
+
+.subscribe-form input {
+  padding: 0.7rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+}
+.subscribe-form button {
+  margin-left: 0.5rem;
+  padding: 0.7rem 1.5rem;
+  background: #5ecbeb;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+.hero9-decor {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 60px;   
+  height: auto;    
+  z-index: 100;       
+}
+.hero9-decor img{
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+.footer-info-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  margin-left: 50px;
+  gap: 2rem;
+  padding: 2rem 0;
+  background-color:#fefaf3;
+}
+.column h2 {
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  line-height: 3%;
+  color: #222;
+  margin-bottom: 1rem;
+}
+.column p {
+  color: #444;
+  line-height: 2.2px;
+  font-size: 0.95rem;
+  line-height: 2.5;
+}
+
+ul li{
+  line-height: 25px;
+}
+
+.phone-block {
+  display: flex;
+  align-items: center;
+  margin-top: 1rem;
+}
+.phone-icon {
+  background-color: #57c28b;
+  color: #fff;
+  padding: 10px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  margin-right: 10px;
+}
+.phone-text small {
+  color: #666;
+}
+.phone-text strong {
+  color: #222;
+  font-size: 1rem;
+}
+
+.column ul {
+  list-style: none;
+  padding: 0;
+}
+.info ul li::before {
+  content: "➤ ";
+  color: #f4b400;
+}
+.contacts ul li::before {
+  content: "✔ ";
+  color: #34a853;
+}
+.column ul li {
+  margin-bottom: 8px;
+}
+.column a {
+  text-decoration: none;
+  color: #444;
+}
+
+.news-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.news-item img {
+  width: 120px;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  display:block;
+  /* object-fit: cover; */
+  /* margin-right: 12px; */
+}
+.news-text strong {
+  display: block;
+  margin-right: 30%;
+  color: #222;
+  margin-bottom: 4px;
+}
+.news-text p {
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.bottom-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 0;
+  border-top: 1px solid #ddd;
+}
+.footer-left img {
+  height: 40px;
+}
+.footer-center {
+  text-align: center;
+}
+.footer-center a {
+  color: #555;
+  text-decoration: none;
+  margin: 0 8px;
+}
+.footer-center span {
+  color: #999;
+}
+.footer-right .btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 20px;
+  margin-left: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.footer-right .demos {
+  background: #f4d03f;
+}
+.footer-right .purchase {
+  background: #f3756d;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-info-section {
+    grid-template-columns: 1fr 1fr; /* 2 columns on tablet */
+  }
+  .bottom-bar {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+@media (max-width: 480px) {
+  .footer-info-section {
+    grid-template-columns: 1fr; /* stack columns on mobile */
+  }
+}
+  
+  </style>
+</head>
+
+<body>
+
+
+
+
+
+
+<header class="header98">
+    <div class="logo32">
+      <img src="c:\Users\ADMIN\OneDrive\Project_img\baby_kidslogo.png" alt="Lion Logo">
+    </div>
+    <nav class="nav45">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Pages</a></li>
+        <li><a href="#">Courses</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="topRight67">
+      <button class="courseBtn21">📩 Courses</button>
+      <div class="callBox11">
+        Call Us<br>
+        <strong>+1 233 587 36</strong>
+      </div>
+    </div>
+  </header>
+
+
+  <section class="hero90">
+    <div class="heroOverlay29">
+      <h1 class="heroTitle66">Blog</h1>
+      <p class="heroSubtitle88">KINDERGARTEN WORDPRESS THEME</p>
+      <div class="searchBox23">
+        <input type="text" placeholder="Type to start searching...">
+        <button>SEARCH</button>
+      </div>
+    </div>
+
+  </section>
+  
+
+
+<section class="card8-section">
+  <div class="card8">
+    <img src="c:\Users\ADMIN\OneDrive\Project_img\post-01.jpeg" alt="Feel the Joy">
+    <div class="card8-content">
+      <span class="date">January 31, 2025</span>
+      <h3 class="title">Feel the Joy</h3>
+      <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+  </div>
+
+  <div class="card8">
+    <img src="c:\Users\ADMIN\OneDrive\Project_img\post-03.jpeg" alt="Happy Hearts">
+    <div class="card8-content">
+      <span class="date">January 31, 2025</span>
+      <h3 class="title">Happy Hearts</h3>
+      <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+  </div>
+
+  <div class="card8">
+    <img src="c:\Users\ADMIN\OneDrive\Project_img\post-02.jpeg" alt="Time to Cuddle">
+    <div class="card8-content">
+      <span class="date">January 31, 2025</span>
+      <h3 class="title">Time to Cuddle</h3>
+      <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="card8-section">
+  <div class="card8">
+    <img src="c:\Users\ADMIN\OneDrive\Project_img\post-04.jpeg" alt="Quiet Moments">
+    <div class="card8-content">
+      <span class="date">January 31, 2025</span>
+      <h3 class="title">Quiet Moments</h3>
+      <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+  </div>
+
+  <div class="card8">
+    <img src="c:\Users\ADMIN\OneDrive\Project_img\post-05.jpg" alt="Little Smiles">
+    <div class="card8-content">
+      <span class="date">January 31, 2025</span>
+      <h3 class="title">Little Smiles</h3>
+      <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+  </div>
+
+  <div class="card8">
+    <img src="c:\Users\ADMIN\OneDrive\Project_img\post-06.jpg" alt="Shine Bright">
+    <div class="card8-content">
+      <span class="date">January 31, 2025</span>
+      <h3 class="title">Shine Bright</h3>
+      <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="hero9-section">
+  <div class="hero9-left">
+    <h1>Learning in Action</h1>
+    <p>Together, we can nurture growth and build confidence</p>
+  </div>
+  <div class="hero9-right">
+    <form class="subscribe-form">
+      <input type="email" placeholder="Email" />
+      <button type="submit">SEND</button>
+    </form>
+  </div>
+  <div class="hero9-decor"> 
+    <img src="c:\Users\ADMIN\OneDrive\Project_img\Untitled-11-copy (1).png" alt="decorative" />
+  </div>
+</section>
+
+<section class="footer-info-section">
+  <div class="column school">
+    <h2>School :</h2>
+    <p>We provide immediate and long-term support to foster your child’s development and well‑being, offering personalized learning, care routines.</p>
+    <div class="phone-block">
+      <div class="phone-icon">📞</div>
+      <div class="phone-text">
+        <small>Call Us</small><br>
+        <strong>+1 233 587 36</strong>
+      </div>
+    </div>
+  </div>
+
+  <div class="column info">
+    <h2>Info :</h2>
+    <ul>
+      <li>Learning Activities</li>
+      <li>Motor Skills Development</li>
+      <li>Creative Expression</li>
+      <li>Social & Group Play</li>
+      <li>Family Support Programs</li>
+    </ul>
+  </div>
+
+  <div class="column contacts">
+    <h2>Contacts :</h2>
+    <ul>
+      <li>General Inquiries</li>
+      <li><a href="mailto:info@babykids.org">info@babykids.org</a></li>
+      <li>Enrollment & Visits</li>
+      <li><a href="mailto:edu@babykids.com">edu@babykids.com</a></li>
+      <li>Educational Coordinator</li>
+    </ul>
+  </div>
+
+  <div class="column news">
+    <h2>Recent News :</h2>
+    <div class="news-item">
+      <img src="c:\Users\ADMIN\OneDrive\Project_img\post-06.jpg" alt="Shine Bright">
+      <div class="news-text">
+        <strong>Shine Bright</strong>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing</p>
+      </div>
+    </div>
+    <div class="news-item">
+      <img src="c:\Users\ADMIN\OneDrive\Project_img\post-05.jpg" alt="Little Smiles">
+      <div class="news-text">
+        <strong>Little Smiles</strong>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bottom-bar">
+  <div class="footer-left">
+    <img src="c:\Users\ADMIN\OneDrive\Project_img\babykidslogo.png" alt="Baby Kids Logo">
+  </div>
+  <div class="footer-center">
+    <a href="#">Partnerships</a>
+    <span>·</span>
+    <a href="#">Customer Support</a>
+    <span>·</span>
+    <a href="#">Privacy Policy</a>
+  </div>
+  <div class="footer-right">
+    <button class="btn demos">DEMOS</button>
+    <button class="btn purchase">PURCHASE</button>
+  </div>
+</footer>
+
+
+
+
+
+
+</body>
+
+</html>
