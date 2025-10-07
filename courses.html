@@ -6,6 +6,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Courses - Baby Kids</title>
   <style>
+    /* ===========================
+   ORIGINAL CSS (user provided)
+   =========================== */
+
     * {
       margin: 0;
       padding: 0;
@@ -16,7 +20,7 @@
       font-family: 'Comic Sans MS', cursive, sans-serif;
     }
 
-
+    /* Header */
     .header98 {
       display: flex;
       justify-content: space-between;
@@ -84,7 +88,6 @@
       color: #333;
     }
 
-
     .hero90 {
       background-image: url('c:\Users\ADMIN\OneDrive\Project_img\post-02.jpeg');
       /* Replace with your actual image path */
@@ -148,15 +151,12 @@
       font-size: 16px;
     }
 
-
     .giraffeImg79 {
       position: absolute;
       bottom: 5px;
       left: 10px;
       width: 100px;
     }
-
-
 
     @media (max-width: 768px) {
       .header98 {
@@ -230,7 +230,6 @@
       object-fit: cover;
       display: block;
     }
-
 
     .course-content {
       padding: 20px;
@@ -493,7 +492,6 @@
       display: block;
     }
 
-
     .footer-info-section {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -663,6 +661,286 @@
         grid-template-columns: 1fr;
       }
     }
+
+    
+    @media (max-width: 1024px) {
+
+      html,
+      body {
+        overflow-x: hidden;
+      }
+
+      .header98 {
+        padding: 20px 30px;
+        gap: 12px;
+      }
+
+      .logo32 {
+        font-size: 28px;
+      }
+
+      .logo32 img {
+        height: 26px;
+      }
+
+      .nav45 ul {
+        gap: 18px;
+      }
+
+    
+      .hero90 {
+        height: 75vh;
+        min-height: 360px;
+        background-position: center top;
+      }
+
+      .heroOverlay29 {
+        padding: 32px;
+      }
+
+      .heroTitle66 {
+        font-size: 60px;
+        letter-spacing: 4px;
+      }
+
+      .searchBox23 {
+        max-width: 520px;
+      }
+
+      .giraffeImg79 {
+        width: 80px;
+        left: 8px;
+        bottom: 8px;
+      }
+
+      .courses-section {
+        padding: 48px 28px;
+        gap: 36px;
+      }
+
+      .course-card {
+        width: 360px;
+      }
+
+      .footer-info-section {
+        margin-left: 24px;
+        gap: 1.25rem;
+        padding: 1.5rem;
+      }
+    }
+
+    /* Small tablets / large phones up to 800px */
+    @media (max-width: 800px) {
+
+      html,
+      body {
+        overflow-x: hidden;
+      }
+
+      .header98 {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 14px 18px;
+      }
+
+      .nav45 ul {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+      }
+
+      .topRight67 {
+        width: 100%;
+        justify-content: flex-start;
+      }
+
+     
+      .hero90 {
+        height: auto;
+        min-height: 55vh;
+      }
+
+      .heroOverlay29 {
+        padding: 24px;
+      }
+
+      .heroTitle66 {
+        font-size: 48px;
+        text-align: left;
+        width: 100%;
+      }
+
+      .searchBox23 {
+        max-width: 100%;
+        width: 100%;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .searchBox23 input,
+      .searchBox23 button {
+        width: 100%;
+        border-radius: 8px;
+      }
+
+      .courses-section {
+        flex-direction: column;
+        padding: 36px 20px;
+        gap: 28px;
+        align-items: center;
+      }
+
+      .course-card {
+        width: calc(100% - 40px);
+        max-width: 540px;
+      }
+
+      .giraffeImg79,
+      .hero9-decor {
+        display: none;
+      }
+      .sone-container {
+        flex-direction: column;
+        gap: 30px;
+        padding: 0 12px;
+      }
+
+      .hero9-section {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+        gap: 10px;
+      }
+
+      .hero9-left h1 {
+        font-size: 34px;
+      }
+    }
+
+    /* Mobile screens up to 480px */
+    @media (max-width: 480px) {
+
+      html,
+      body {
+        overflow-x: hidden;
+      }
+
+      .header98 {
+        padding: 10px 12px;
+        gap: 10px;
+      }
+
+      .logo32 {
+        font-size: 22px;
+      }
+
+      .logo32 img {
+        height: 22px;
+      }
+
+      .nav45 ul {
+        gap: 12px;
+        font-size: 14px;
+      }
+
+      .hero90 {
+        height: 48vh;
+        min-height: 240px;
+        background-position: center;
+      }
+
+      .heroOverlay29 {
+        padding: 16px;
+      }
+
+      .heroTitle66 {
+        font-size: 32px;
+        letter-spacing: 2px;
+        text-align: center;
+      }
+
+      .heroSubtitle88 {
+        font-size: 12px;
+      }
+
+      .searchBox23 {
+        gap: 8px;
+      }
+
+      .searchBox23 input,
+      .searchBox23 button {
+        padding: 12px;
+        font-size: 14px;
+      }
+
+      .courses-section {
+        padding: 20px 12px;
+        gap: 16px;
+      }
+
+      .course-card {
+        width: 100%;
+        max-width: 520px;
+        border-radius: 10px;
+      }
+
+      .course-image img {
+        height: 180px;
+        object-fit: cover;
+      }
+
+      .hero9-left h1 {
+        font-size: 28px;
+      }
+
+      .footer-info-section {
+        grid-template-columns: 1fr;
+        margin-left: 12px;
+        padding: 12px;
+        gap: 12px;
+      }
+
+      .bottom-bar {
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+        text-align: center;
+      }
+
+      .footer-left img {
+        height: 36px;
+      }
+    }
+
+    /* Extra small phones up to 360px */
+    @media (max-width: 360px) {
+      .heroTitle66 {
+        font-size: 28px;
+      }
+
+      .logo32 {
+        font-size: 20px;
+      }
+
+      .nav45 ul li a {
+        font-size: 13px;
+      }
+
+      .searchBox23 input,
+      .searchBox23 button {
+        padding: 10px;
+      }
+
+      .course-image img {
+        height: 150px;
+      }
+
+      .course-card {
+        padding: 8px;
+      }
+    }
+
+   
   </style>
 </head>
 
@@ -671,16 +949,16 @@
   <!-- Header -->
   <header class="header98">
     <div class="logo32">
-      <img src="c:\Users\ADMIN\OneDrive\Project_img\baby_kidslogo.png" alt="Lion Logo">
+      <img src="./Project_img/baby_kidslogo.png" alt="Lion Logo">
     </div>
     <nav class="nav45">
       <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Pages</a></li>
-        <li><a href="#">Courses</a></li>
-        <li><a href="#">Blog</a></li>
-        <li><a href="#">Contact</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about_kindergarten.html">About</a></li>
+        <li><a href="page.html">Pages</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
     <div class="topRight67">
@@ -704,14 +982,14 @@
     </div>
 
     <!-- Decorative Images -->
-    <img src="c:\Users\ADMIN\OneDrive\Project_img\ani-04.png" class="giraffeImg79" alt="Giraffe">
+    <img src="./Project_img/ani-04.png" class="giraffeImg79" alt="Giraffe">
   </section>
 
   <section class="courses-section">
     <!-- Course 1 -->
     <div class="course-card">
       <div class="course-image">
-        <img src="c:\Users\ADMIN\OneDrive\Project_img\course-01-300x200.jpeg" alt="Discovery Lab">
+        <img src="./Project_img/course-01-300x200.jpeg" alt="Discovery Lab">
       </div>
       <div class="course-content">
         <div class="course-header">
@@ -739,7 +1017,7 @@
     <!-- Course 2 -->
     <div class="course-card">
       <div class="course-image">
-        <img src="c:\Users\ADMIN\OneDrive\Project_img\course-04-300x200.jpeg" alt="Groove Fitness">
+        <img src="./Project_img/course-04-300x200.jpeg" alt="Groove Fitness">
       </div>
       <div class="course-content">
         <div class="course-header">
@@ -765,7 +1043,7 @@
     <!-- Course 3 -->
     <div class="course-card">
       <div class="course-image">
-        <img src="c:\Users\ADMIN\OneDrive\Project_img\course-05-300x200.jpeg" alt="Language Fun">
+        <img src="./Project_img/course-05-300x200.jpeg" alt="Language Fun">
       </div>
       <div class="course-content">
         <div class="course-header">
@@ -794,7 +1072,7 @@
   <section class="courses-section">
     <div class="course-card">
       <div class="course-image">
-        <img src="c:\Users\ADMIN\OneDrive\Project_img\course-06-300x200.jpeg" alt="Little Scientists">
+        <img src="./Project_img/course-06-300x200.jpeg" alt="Little Scientists">
       </div>
       <div class="course-content">
         <div class="course-header">
@@ -820,7 +1098,7 @@
 
     <div class="course-card">
       <div class="course-image">
-        <img src="c:\Users\ADMIN\OneDrive\Project_img\course-02-300x200.jpeg" alt="Nature Explorers">
+        <img src="./Project_img/course-02-300x200.jpeg" alt="Nature Explorers">
       </div>
       <div class="course-content">
         <div class="course-header">
@@ -845,7 +1123,7 @@
 
     <div class="course-card">
       <div class="course-image">
-        <img src="c:\Users\ADMIN\OneDrive\Project_img\post-05.jpg" alt="Sensory Playtime">
+        <img src="./Project_img/post-05.jpg" alt="Sensory Playtime">
       </div>
       <div class="course-content">
         <div class="course-header">
@@ -882,7 +1160,7 @@
       </form>
     </div>
     <div class="hero9-decor">
-      <img src="c:\Users\ADMIN\OneDrive\Project_img\Untitled-11-copy (1).png" alt="decorative" />
+      <img src="./Project_img/Untitled-11-copy (1).png" alt="decorative" />
     </div>
   </section>
   <section class="footer-info-section">
@@ -924,14 +1202,14 @@
     <div class="column news">
       <h2>Recent News :</h2>
       <div class="news-item">
-        <img src="c:\Users\ADMIN\OneDrive\Project_img\post-06.jpg" alt="Shine Bright">
+        <img src="./Project_img/post-06.jpg" alt="Shine Bright">
         <div class="news-text">
           <strong>Shine Bright</strong>
           <p>Lorem ipsum dolor sit amet, consectetur adipiscing</p>
         </div>
       </div>
       <div class="news-item">
-        <img src="c:\Users\ADMIN\OneDrive\Project_img\post-05.jpg" alt="Little Smiles">
+        <img src="./Project_img/post-05.jpg" alt="Little Smiles">
         <div class="news-text">
           <strong>Little Smiles</strong>
           <p>Lorem ipsum dolor sit amet, consectetur adipiscing</p>
@@ -942,7 +1220,7 @@
 
   <footer class="bottom-bar">
     <div class="footer-left">
-      <img src="c:\Users\ADMIN\OneDrive\Project_img\babykidslogo.png" alt="Baby Kids Logo">
+      <img src="./Project_img/babykidslogo.png" alt="Baby Kids Logo">
     </div>
     <div class="footer-center">
       <a href="#">Partnerships</a>
